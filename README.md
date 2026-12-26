@@ -17,9 +17,9 @@ Modular (*bongkar-pasang*) 3D character library built in Blender 5.3 using MPFB2
     - `W_05_Alis` (`Barbie_Brow_L`, `Barbie_Brow_R`)
     - `W_06_Gigi` (`Barbie_Teeth`)
   - `01_Wanita_Hair`
-    - `W_Hair_V1_LongWavy` (`W_Hair_V1_LongWavy_Strands`, `W_Hair_V1_LongWavy_RootLiner`)
-    - `W_Hair_V2_Curly` (`W_Hair_V2_Curly_Strands`, `W_Hair_V2_Curly_RootLiner`)
-    - `W_Hair_V3_SidePartWaves` (`W_Hair_V3_SidePartWaves_Strands`, `W_Hair_V3_SidePartWaves_RootLiner`)
+    - `W_Hair_01_Ikal` (`W_Hair_01_Ikal_Strands`, `W_Hair_01_Ikal_RootLiner`)
+    - `W_Hair_02_Keriting` (`W_Hair_02_Keriting_Strands`, `W_Hair_02_Keriting_RootLiner`)
+    - `W_Hair_03_Lurus` (`W_Hair_03_Lurus_Strands`, `W_Hair_03_Lurus_RootLiner`)
   - `01_Wanita_Outfits`
     - `W_Outfit_00_BaseUnderwear` (`Barbie_Underwear_Top`, `Barbie_Underwear_Bottom`)
 - `02_Pria`
