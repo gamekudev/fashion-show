@@ -12,7 +12,11 @@ AAA-upgraded modular (*bongkar-pasang*) 3D character library built in Blender 5.
 ## Outliner Structure (`01_Wanita`)
 - `00_Studio` — AgX 4-point fashion studio lighting & camera
 - `01_Wanita_Anatomy`
-  - `W_01_Rig` (`Barbie_Body_MPFB.rig`)
+  - `W_01_Rig` (`Barbie_Body_MPFB.rig`) — includes **4 seamless looping NLA-stashed animations (30fps, Godot `.glb` ready)**:
+    - `Idle_DressingRoom` (96f — relaxed model stance + gentle breathing, default active)
+    - `Walk_Catwalk` (40f — narrow centerline runway walk + hip sway)
+    - `Pose_Runway_01` (60f — confident end-of-runway hip pose)
+    - `Pose_Runway_02_Turn` (60f — 3/4 over-the-shoulder glam pose)
   - `W_02_Body` (`Barbie_Body_MPFB` — AAA PBR skin with micro-pores & SSS, anatomical vertex groups `Part_Kepala`, `Part_Badan`, `Part_Tangan_L/R`, `Part_Kaki_L/R`, plus **16 Godot-ready BlendShapes**):
     - **4 Eye Shapes**: `EyeShape_CatEye`, `EyeShape_DoeBig`, `EyeShape_Almond`, `EyeShape_Sultry`
     - **8 Facial/Eye Expressions**: `Expr_Blink`, `Expr_Wink_L`, `Expr_Wink_R`, `Expr_Smile_Soft`, `Expr_Smile_Big`, `Expr_Fierce_Runway`, `Expr_Surprised`, `Expr_Pout_Kiss`
