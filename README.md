@@ -6,7 +6,8 @@ AAA-upgraded modular (*bongkar-pasang*) 3D character library built in Blender 5.
 - `wanita_base.blend` — Lightweight AAA base character (`00_Studio`, `01_Wanita_Anatomy`, `W_Outfit_00_BaseUnderwear`)
 - `wanita_hair.blend` — Lightweight low-poly MPFB2 hair-cards library (`01_Wanita_Hair`: 3 hair types × 3 styles = 9 hairstyles, textures packed)
 - `wanita_outfits.blend` — Pure outfit library (`01_Wanita_Outfits`: Tops, Bottoms, Dresses, Footwear, Accessories)
-- `barbie_mpfb.blend` — Full master scene combining AAA Base + 9 MPFB2 Hairstyles + Batch 1 Outfits
+- `stage_fashion_show.blend` — Ultra-lightweight modular Fashion Show runway stage (`03_Stage_FashionShow`, 1,204 polys)
+- `barbie_mpfb.blend` — Full master scene combining AAA Base + 9 MPFB2 Hairstyles + 23 Outfits + 4 Animations + Runway Stage
 - `barbie_eyelash_alpha.png` — 2048×512 anti-aliased eyelash alpha texture (also packed inside `.blend`)
 
 ## Outliner Structure (`01_Wanita`)
@@ -37,3 +38,8 @@ AAA-upgraded modular (*bongkar-pasang*) 3D character library built in Blender 5.
   - `W_Outfit_04_Footwear` (4): `W_Shoes_01_RunwayPumps`, `W_Shoes_02_KneeBoots`, `W_Shoes_03_AnkleBoots`, `W_Shoes_04_BalletFlats`
   - `W_Outfit_05_Accessories` (6): `W_Acc_01_Necklace`, `W_Acc_02_ClutchBag`, `W_Acc_03_LeopardGlasses`, `W_Acc_04_FashionShades`, `W_Acc_05_FedoraHat`, `W_Acc_06_GoldEarrings`
 - `02_Pria` — Matching placeholder hierarchy ready for Male character
+- `03_Stage_FashionShow` *(1,204 polys total, Godot Web/Mobile ready, 1-click Eye-icon toggle)*
+  - `S_01_RunwayDeck` — Glossy obsidian catwalk (`Z=0.0`), gold trim, warm/rose LED edge strips, photographer pit barrier
+  - `S_02_BackdropArch` — Gold-framed backstage portal arch, glowing LED video screen, 4 architectural light pillars
+  - `S_03_SeatingVIP` — 2-tier velvet VIP runway benches flanking both sides
+  - `S_04_TrussLighting` — Overhead matte-black stage truss, spotlight cans, and runway spotlights
