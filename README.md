@@ -30,6 +30,6 @@ AAA-upgraded modular (*bongkar-pasang*) 3D character library built in Blender 5.
   - `W_Outfit_01_Tops` (4): `W_Top_01_ChicBlouse`, `W_Top_02_BodiceTop`, `W_Top_03_TurtleneckHalter`, `W_Top_04_KeyholeTank`
   - `W_Outfit_02_Bottoms` (5): `W_Bottom_01_PleatedSkirt`, `W_Bottom_02_MiniSkirt`, `W_Bottom_03_TieredMiniSkirt`, `W_Bottom_04_WoolPants`, `W_Bottom_05_JeansShorts`
   - `W_Outfit_03_Dresses` (4): `W_Dress_01_CocktailDress`, `W_Dress_02_CutOutDress`, `W_Dress_03_HalterMidi`, `W_Dress_04_StraplessRuffle`
-  - `W_Outfit_04_Footwear` (4): `W_Shoes_01_RunwayPumps`, `W_Shoes_02_StilettoBooties`, `W_Shoes_03_AnkleBoots`, `W_Shoes_04_BalletFlats`
+  - `W_Outfit_04_Footwear` (4): `W_Shoes_01_RunwayPumps`, `W_Shoes_02_KneeBoots`, `W_Shoes_03_AnkleBoots`, `W_Shoes_04_BalletFlats`
   - `W_Outfit_05_Accessories` (6): `W_Acc_01_Necklace`, `W_Acc_02_ClutchBag`, `W_Acc_03_LeopardGlasses`, `W_Acc_04_FashionShades`, `W_Acc_05_FedoraHat`, `W_Acc_06_GoldEarrings`
 - `02_Pria` — Matching placeholder hierarchy ready for Male character
