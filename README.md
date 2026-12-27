@@ -25,11 +25,11 @@ AAA-upgraded modular (*bongkar-pasang*) 3D character library built in Blender 5.
   - `W_Hair_01_Ikal`: `W_Ikal_S1_LongWaves`, `W_Ikal_S2_WavyBob`, `W_Ikal_S3_PrincessWaves`
   - `W_Hair_02_Keriting`: `W_Keriting_S1_LongCurly`, `W_Keriting_S2_CurlyBob`, `W_Keriting_S3_CurlyVol`
   - `W_Hair_03_Lurus`: `W_Lurus_S1_LongSleek`, `W_Lurus_S2_BobBangs`, `W_Lurus_S3_HighBun`
-- `01_Wanita_Outfits` *(5 mix-and-match modular slots, woven PBR fabrics, rigged to `Barbie_Body_MPFB.rig`)*
-  - `W_Outfit_00_BaseUnderwear`
-  - `W_Outfit_01_Tops` → `W_Top_01_ChicBlouse`
-  - `W_Outfit_02_Bottoms` → `W_Bottom_01_PleatedSkirt`
-  - `W_Outfit_03_Dresses` → `W_Dress_01_CocktailDress`
-  - `W_Outfit_04_Footwear` → `W_Shoes_01_RunwayPumps`
-  - `W_Outfit_05_Accessories` → `W_Acc_01_Necklace`, `W_Acc_02_ClutchBag`
+- `01_Wanita_Outfits` *(22 modular mix-and-match items across 5 slots, rigged to `Barbie_Body_MPFB.rig`, 1-click Eye-icon toggle)*
+  - `W_Outfit_00_BaseUnderwear` *(hidden by default when wearing outfits, 1-click toggle)*
+  - `W_Outfit_01_Tops` (4): `W_Top_01_ChicBlouse`, `W_Top_02_BodiceTop`, `W_Top_03_TurtleneckHalter`, `W_Top_04_KeyholeTank`
+  - `W_Outfit_02_Bottoms` (5): `W_Bottom_01_PleatedSkirt`, `W_Bottom_02_MiniSkirt`, `W_Bottom_03_TieredMiniSkirt`, `W_Bottom_04_WoolPants`, `W_Bottom_05_JeansShorts`
+  - `W_Outfit_03_Dresses` (4): `W_Dress_01_CocktailDress`, `W_Dress_02_CutOutDress`, `W_Dress_03_HalterMidi`, `W_Dress_04_StraplessRuffle`
+  - `W_Outfit_04_Footwear` (4): `W_Shoes_01_RunwayPumps`, `W_Shoes_02_StilettoBooties`, `W_Shoes_03_AnkleBoots`, `W_Shoes_04_BalletFlats`
+  - `W_Outfit_05_Accessories` (6): `W_Acc_01_Necklace`, `W_Acc_02_ClutchBag`, `W_Acc_03_LeopardGlasses`, `W_Acc_04_FashionShades`, `W_Acc_05_FedoraHat`, `W_Acc_06_GoldEarrings`
 - `02_Pria` — Matching placeholder hierarchy ready for Male character
