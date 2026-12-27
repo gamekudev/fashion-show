@@ -2,6 +2,7 @@
 *.blend1
 *.blend2
 *.blend@
+*_backup_*.blend
 
 # OS files
 .DS_Store

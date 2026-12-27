@@ -1,25 +1,25 @@
-# Fashion Show — Modular 3D Characters (Blender)
+# Fashion Show — AAA Modular 3D Characters (Blender + Godot Ready)
 
-Modular (*bongkar-pasang*) 3D character library built in Blender 5.3 using MPFB2, structured separately for **Wanita** (`01_Wanita`) and **Pria** (`02_Pria`).
+AAA-upgraded modular (*bongkar-pasang*) 3D character library built in Blender 5.3 using **MPFB2** + MakeHuman Community CC0/CC-BY low-poly hair-cards, optimized for **Godot (Web & Mobile)** export.
 
 ## Modular Files
-- `wanita_base.blend` — Lightweight base character (`00_Studio`, `01_Wanita_Anatomy`, `W_Outfit_00_BaseUnderwear`)
-- `wanita_hair.blend` — Pure hair library (`01_Wanita_Hair`: 3 hair types × 3 styles = 9 modular hairstyles)
+- `wanita_base.blend` — Lightweight AAA base character (`00_Studio`, `01_Wanita_Anatomy`, `W_Outfit_00_BaseUnderwear`)
+- `wanita_hair.blend` — Lightweight low-poly MPFB2 hair-cards library (`01_Wanita_Hair`: 3 hair types × 3 styles = 9 hairstyles, textures packed)
 - `wanita_outfits.blend` — Pure outfit library (`01_Wanita_Outfits`: Tops, Bottoms, Dresses, Footwear, Accessories)
-- `barbie_mpfb.blend` — Full master scene combining Base + Hair + Outfits
+- `barbie_mpfb.blend` — Full master scene combining AAA Base + 9 MPFB2 Hairstyles + Batch 1 Outfits
 - `barbie_eyelash_alpha.png` — 2048×512 anti-aliased eyelash alpha texture (also packed inside `.blend`)
 
 ## Outliner Structure (`01_Wanita`)
-- `00_Studio` — 3-point studio lighting & camera
+- `00_Studio` — AgX 4-point fashion studio lighting & camera
 - `01_Wanita_Anatomy`
   - `W_01_Rig` (`Barbie_Body_MPFB.rig`)
-  - `W_02_Body` (`Barbie_Body_MPFB` + anatomical vertex groups: `Part_Kepala`, `Part_Badan`, `Part_Tangan_L/R`, `Part_Kaki_L/R`)
-  - `W_03_Mata`, `W_04_BuluMata`, `W_05_Alis`, `W_06_Gigi`
-- `01_Wanita_Hair` *(3 types × 3 modular styles = 9 styles, 1-click folder toggle)*
-  - `W_Hair_01_Ikal`: `W_Ikal_S1_LongWavy`, `W_Ikal_S2_SidePartBob`, `W_Ikal_S3_HalfUpWaves`
-  - `W_Hair_02_Keriting`: `W_Keriting_S1_LongBangs`, `W_Keriting_S2_ShortAfroBob`, `W_Keriting_S3_HighPuff`
-  - `W_Hair_03_Lurus`: `W_Lurus_S1_LongSleek`, `W_Lurus_S2_BobBangs`, `W_Lurus_S3_HighBunBangs`
-- `01_Wanita_Outfits` *(5 mix-and-match modular slots, rigged to `Barbie_Body_MPFB.rig`)*
+  - `W_02_Body` (`Barbie_Body_MPFB` — AAA PBR skin with micro-pores & SSS + anatomical vertex groups `Part_Kepala`, `Part_Badan`, `Part_Tangan_L/R`, `Part_Kaki_L/R`)
+  - `W_03_Mata` (multi-layered realistic iris + wet cornea coat), `W_04_BuluMata`, `W_05_Alis`, `W_06_Gigi`
+- `01_Wanita_Hair` *(3 types × 3 modular MPFB2 hair-card styles = 9 styles, 1-click Eye-icon toggle)*
+  - `W_Hair_01_Ikal`: `W_Ikal_S1_LongWaves`, `W_Ikal_S2_WavyBob`, `W_Ikal_S3_PrincessWaves`
+  - `W_Hair_02_Keriting`: `W_Keriting_S1_LongCurly`, `W_Keriting_S2_CurlyBob`, `W_Keriting_S3_CurlyVol`
+  - `W_Hair_03_Lurus`: `W_Lurus_S1_LongSleek`, `W_Lurus_S2_BobBangs`, `W_Lurus_S3_HighBun`
+- `01_Wanita_Outfits` *(5 mix-and-match modular slots, woven PBR fabrics, rigged to `Barbie_Body_MPFB.rig`)*
   - `W_Outfit_00_BaseUnderwear`
   - `W_Outfit_01_Tops` → `W_Top_01_ChicBlouse`
   - `W_Outfit_02_Bottoms` → `W_Bottom_01_PleatedSkirt`
